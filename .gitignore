@@ -1,0 +1,10 @@
+# Claude Code memory & MCP config (local only)
+.claude/
+.mcp.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/settings.json

@@ -1,0 +1,63 @@
+/* Responsive Design */
+
+/* Mobile First — no changes needed for phones */
+
+/* iPad & Tablet (768px+) */
+@media (min-width: 768px) {
+  .app {
+    max-width: 430px;
+  }
+}
+
+/* Landscape Mode */
+@media (max-height: 600px) and (orientation: landscape) {
+  .bottom-nav {
+    height: 50px;
+  }
+
+  .nav-label {
+    display: none;
+  }
+
+  .nav-item--create {
+    width: 40px;
+    height: 40px;
+  }
+
+  .app-content {
+    padding-bottom: 50px;
+  }
+
+  .screen.has-bottom-nav {
+    padding-bottom: calc(50px + var(--space-lg));
+  }
+}
+
+/* Safe Area Support (iPhone Notch, etc.) */
+@supports (padding: max(0px)) {
+  .bottom-nav {
+    padding-bottom: max(0px, env(safe-area-inset-bottom));
+  }
+
+  .top-app-bar {
+    padding-top: env(safe-area-inset-top);
+  }
+
+  .app-content {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Dark Mode (optional) */
+@media (prefers-color-scheme: dark) {
+  /* Add dark mode styles here if needed */
+}

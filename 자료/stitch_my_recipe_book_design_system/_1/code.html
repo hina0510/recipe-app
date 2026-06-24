@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+
+<html lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>가입하기 - My Recipe Book</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&amp;family=DM+Sans:wght@400;500&amp;family=Roboto+Mono&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "warning": "#D97706",
+                        "info": "#2563EB",
+                        "surface-bright": "#fbf9f8",
+                        "tertiary-fixed": "#7ffc97",
+                        "on-primary-fixed-variant": "#93000b",
+                        "on-secondary-fixed": "#370e00",
+                        "primary-fixed-dim": "#ffb4ab",
+                        "on-tertiary": "#ffffff",
+                        "surface-variant": "#e4e2e2",
+                        "on-surface-variant": "#5c403c",
+                        "on-tertiary-container": "#e7ffe4",
+                        "success": "#16A34A",
+                        "surface": "#FFFFFF",
+                        "secondary-fixed": "#ffdbce",
+                        "surface-container-high": "#eae8e7",
+                        "on-error": "#ffffff",
+                        "inverse-on-surface": "#f2f0f0",
+                        "primary-fixed": "#ffdad6",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "warm-gray": "#F5F5F5",
+                        "on-secondary-container": "#571a00",
+                        "surface-dim": "#dbd9d9",
+                        "inverse-surface": "#303030",
+                        "error": "#EF4444",
+                        "outline-variant": "#e6bdb8",
+                        "outline": "#916f6b",
+                        "surface-tint": "#bf0715",
+                        "surface-container-low": "#f5f3f3",
+                        "on-primary-container": "#fff6f5",
+                        "on-tertiary-fixed-variant": "#005320",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#7f2b00",
+                        "on-background": "#1b1c1c",
+                        "primary-container": "#dc2626",
+                        "secondary-fixed-dim": "#ffb599",
+                        "surface-container-highest": "#e4e2e2",
+                        "error-container": "#ffdad6",
+                        "secondary": "#a73a00",
+                        "background": "#FFFFFF",
+                        "on-primary-fixed": "#410002",
+                        "on-error-container": "#93000a",
+                        "primary": "#b70011",
+                        "on-surface": "#1b1c1c",
+                        "tertiary": "#00682b",
+                        "secondary-container": "#fd651e",
+                        "surface-container": "#efeded",
+                        "tertiary-fixed-dim": "#62df7d",
+                        "inverse-primary": "#ffb4ab",
+                        "tertiary-container": "#008438",
+                        "on-tertiary-fixed": "#002109"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "6px",
+                        "margin-desktop": "48px",
+                        "lg": "18px",
+                        "gutter": "12px",
+                        "margin-mobile": "18px",
+                        "xl": "24px",
+                        "3xl": "48px",
+                        "2xl": "36px",
+                        "md": "12px",
+                        "base": "6px",
+                        "xs": "3px"
+                    },
+                    "fontFamily": {
+                        "title-md": ["Poppins"],
+                        "label-sm": ["DM Sans"],
+                        "body-md": ["DM Sans"],
+                        "label-md": ["DM Sans"],
+                        "headline-md": ["Poppins"],
+                        "headline-lg": ["Poppins"],
+                        "body-lg": ["DM Sans"],
+                        "headline-sm": ["Poppins"],
+                        "mono": ["Roboto Mono"],
+                        "headline-lg-mobile": ["Poppins"]
+                    },
+                    "fontSize": {
+                        "title-md": ["15px", {"lineHeight": "20px", "fontWeight": "600"}],
+                        "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "body-md": ["14px", {"lineHeight": "22px", "fontWeight": "400"}],
+                        "label-md": ["12px", {"lineHeight": "18px", "fontWeight": "500"}],
+                        "headline-md": ["22px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "headline-lg": ["28px", {"lineHeight": "34px", "fontWeight": "700"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-sm": ["18px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "mono": ["13px", {"lineHeight": "18px", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "30px", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #FFFFFF;
+            color: #1b1c1c;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .app-shadow-l1 {
+            box-shadow: 0 3px 6px rgba(183, 0, 17, 0.08);
+        }
+        .app-shadow-l2 {
+            box-shadow: 0 12px 24px rgba(183, 0, 17, 0.12);
+        }
+        .app-shadow-l3 {
+            box-shadow: 0 32px 64px rgba(183, 0, 17, 0.20);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="flex min-h-screen flex-col font-body-md text-body-md">
+<!-- Top Navigation Anchor (Suppressed Labels but kept Brand Identity) -->
+<header class="fixed top-0 z-50 flex h-14 w-full items-center justify-between bg-surface px-margin-mobile shadow-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary cursor-pointer active:scale-95 transition-transform" data-icon="arrow_back">arrow_back</span>
+<h1 class="font-headline-md text-headline-md font-bold tracking-tight text-primary">My Recipe Book</h1>
+</div>
+</header>
+<main class="flex flex-1 flex-col items-center justify-center px-margin-mobile pt-14 pb-12">
+<div class="w-full max-w-md space-y-8">
+<!-- Hero Visual Context -->
+<div class="relative h-48 w-full overflow-hidden rounded-xl app-shadow-l1">
+<img alt="Kitchen ingredients" class="h-full w-full object-cover" data-alt="A top-down view of fresh cooking ingredients including vibrant red tomatoes, aromatic herbs, and a dusting of flour on a clean white kitchen counter. The scene is bathed in warm, natural morning sunlight, creating a tactile and inviting foodie atmosphere. The color palette emphasizes rich reds and clean whites to match the brand identity of a premium recipe organizer application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfpaxwrnbIcU16UApzHDzqsac0agMK2FPgHJyTDl8GnQExRpxVQz5IHloXty2k-DYKNPRwWKJ7qxuijORcZsaPmgl8FiMyUaDd-3ka0PSfxUbsXHCAsN0Mqxf8serJwtFQOFevKVXA6k93r0GRzjTReNGB1KrJ8zZKb691jw78430KcBhXe_1sgXOvzp9iNwrghazPi3YKBZcvwb8jqfj-_VcjekoxCNkKOiEg54Qz0krrYjufQvkDD0kO6OgGJYbVpZTCTwSkUwTN"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+<div class="absolute bottom-4 left-4 text-white">
+<h2 class="font-headline-sm text-headline-sm">나만의 레시피 여행을 시작하세요</h2>
+</div>
+</div>
+<!-- Sign Up Form Header -->
+<div class="space-y-2">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-on-background">가입하기</h3>
+<p class="font-body-md text-on-surface-variant">더 많은 기능을 사용하려면 계정을 만드세요.</p>
+</div>
+<!-- Inputs -->
+<form class="space-y-4" onsubmit="event.preventDefault();">
+<div class="space-y-1.5">
+<label class="font-label-md text-label-md text-outline" for="name">이름</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-outline" data-icon="person">person</span>
+<input class="h-[42px] w-full rounded-xl border-1.5 border-outline-variant bg-surface-container-lowest pl-10 pr-4 outline-none focus:border-primary transition-colors" id="name" placeholder="홍길동" type="text"/>
+</div>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-md text-label-md text-outline" for="email">이메일</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-outline" data-icon="mail">mail</span>
+<input class="h-[42px] w-full rounded-xl border-1.5 border-outline-variant bg-surface-container-lowest pl-10 pr-4 outline-none focus:border-primary transition-colors" id="email" placeholder="recipe@example.com" type="email"/>
+</div>
+</div>
+<div class="space-y-1.5">
+<label class="font-label-md text-label-md text-outline" for="password">비밀번호</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-outline" data-icon="lock">lock</span>
+<input class="h-[42px] w-full rounded-xl border-1.5 border-outline-variant bg-surface-container-lowest pl-10 pr-12 outline-none focus:border-primary transition-colors" id="password" placeholder="8자 이상 입력해주세요" type="password"/>
+<span class="material-symbols-outlined absolute right-3 text-outline cursor-pointer hover:text-primary transition-colors" data-icon="visibility">visibility</span>
+</div>
+</div>
+<!-- Primary Action -->
+<button class="mt-6 w-full rounded-full bg-primary py-3 font-headline-sm text-headline-sm text-white transition-all active:scale-95 active:bg-on-primary-fixed-variant app-shadow-l2">
+                    가입하기
+                </button>
+</form>
+<!-- Divider -->
+<div class="flex items-center gap-4 py-2">
+<div class="h-[1px] flex-1 bg-outline-variant"></div>
+<span class="font-label-sm text-label-sm text-outline">또는 다음으로 가입</span>
+<div class="h-[1px] flex-1 bg-outline-variant"></div>
+</div>
+<!-- Social Registration -->
+<div class="grid grid-cols-2 gap-gutter">
+<button class="flex h-[48px] items-center justify-center gap-2 rounded-xl border-1.5 border-outline-variant bg-surface hover:bg-surface-container-low active:scale-95 transition-all">
+<svg class="h-5 w-5" viewbox="0 0 24 24">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"></path>
+</svg>
+<span class="font-label-md text-label-md text-on-surface">Google</span>
+</button>
+<button class="flex h-[48px] items-center justify-center gap-2 rounded-xl bg-[#FEE500] hover:bg-[#FADA00] active:scale-95 transition-all">
+<svg class="h-5 w-5" fill="currentColor" viewbox="0 0 24 24">
+<path d="M12 3C6.477 3 2 6.48 2 10.79c0 2.76 1.83 5.17 4.58 6.64-.17.65-.63 2.34-.73 2.68-.12.44.15.43.33.32.13-.08 2.22-1.51 3.12-2.12.9.22 1.8.34 2.7.34 5.523 0 10-3.48 10-7.79S17.523 3 12 3z"></path>
+</svg>
+<span class="font-label-md text-label-md text-[#191919]">Kakao</span>
+</button>
+</div>
+<!-- Login Link -->
+<div class="pt-4 text-center">
+<p class="font-body-md text-on-surface-variant">
+                    이미 계정이 있으신가요? 
+                    <a class="ml-1 font-bold text-primary hover:underline underline-offset-4 decoration-primary/30" href="#">로그인</a>
+</p>
+</div>
+</div>
+</main>
+<!-- Success Feedback Overlay (Hidden by default) -->
+<div class="fixed bottom-6 left-1/2 z-[100] -translate-x-1/2 translate-y-20 opacity-0 transition-all duration-300" id="success-toast">
+<div class="flex items-center gap-3 rounded-full bg-on-background px-6 py-3 text-white shadow-lg">
+<span class="material-symbols-outlined text-success" data-icon="check_circle">check_circle</span>
+<span class="font-label-md text-label-md">환영합니다! 가입이 완료되었습니다.</span>
+</div>
+</div>
+<script>
+        // Simple micro-interaction for button and toast
+        document.querySelector('button.bg-primary').addEventListener('click', () => {
+            const toast = document.getElementById('success-toast');
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+            
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+                toast.classList.remove('translate-y-0', 'opacity-100');
+            }, 3000);
+        });
+
+        // Simple toggle for password visibility
+        const togglePass = document.querySelector('[data-icon="visibility"]');
+        const passInput = document.getElementById('password');
+        togglePass.addEventListener('click', () => {
+            if (passInput.type === 'password') {
+                passInput.type = 'text';
+                togglePass.textContent = 'visibility_off';
+            } else {
+                passInput.type = 'password';
+                togglePass.textContent = 'visibility';
+            }
+        });
+    </script>
+</body></html>
